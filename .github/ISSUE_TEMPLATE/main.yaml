@@ -1,0 +1,46 @@
+name: Standard Issue
+description: Follow the model below to describe your Issue
+title: "[Issue]: "
+labels: []
+assignees: []
+
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: Describe here what needs to be done in this issue.
+      placeholder: Write your description here...
+    validations:
+      required: true
+
+  - type: textarea
+    id: acceptance-criteria
+    attributes:
+      label: Acceptance criteria
+      description: List your acceptance criteria in clear topics.
+      placeholder: |
+        - First criteria
+        - Second criteria
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: dor
+    attributes:
+      label: Definition Of Ready (DoR)
+      options:
+        - label: Clear title
+        - label: Detailed description
+        - label: Acceptance criteria
+        - label: Estimation
+
+  - type: checkboxes
+    id: dod
+    attributes:
+      label: Definition Of Done (DoD)
+      options:
+        - label: Code implemented
+        - label: Tests executed
+        - label: Code review
+        - label: Documentation
